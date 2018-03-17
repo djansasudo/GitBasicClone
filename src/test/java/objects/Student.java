@@ -1,6 +1,6 @@
 package objects;
 
-public class Student implements PersonInterface {
+public class Student implements Person {
     private int id;
     private String name;
 

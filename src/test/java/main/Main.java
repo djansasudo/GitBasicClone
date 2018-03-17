@@ -13,5 +13,16 @@ public class Main {
 
         Student studentHonza = new Student(2, "Honza Novák");
         System.out.println(studentHonza.toString());
+
+        Person personVysvetlovatel = new Teacher(1, "Adam Vysvětlovatel");
+        System.out.println(personVysvetlovatel.toString());
+
+        Teacher teacherVysvetlovatel = (Teacher) personVysvetlovatel;
+        teacherVysvetlovatel.addStudent(studentFranta);
+        teacherVysvetlovatel.addStudent(studentHonza);
+        teacherVysvetlovatel.writeAllStudents();
+
+        teacherVysvetlovatel.removeStudent(studentHonza);
+        teacherVysvetlovatel.writeAllStudents();
     }
 }

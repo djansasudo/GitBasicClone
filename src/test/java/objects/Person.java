@@ -1,6 +1,6 @@
 package objects;
 
-public interface PersonInterface {
+public interface Person {
 
     public String getName();
 
