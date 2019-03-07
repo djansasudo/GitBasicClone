@@ -14,7 +14,7 @@ public class Main {
         Student studentHonza = new Student(2, "Honza Novák");
         System.out.println(studentHonza.toString());
 
-        Person personVysvetlovatel = new Teacher(1, "Adam Vysvětlovatel");
+        Person personVysvetlovatel = new Teacher(1, "Petr Vysvětlovatel");
         System.out.println(personVysvetlovatel.toString());
 
         Teacher teacherVysvetlovatel = (Teacher) personVysvetlovatel;
