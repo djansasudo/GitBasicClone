@@ -1,0 +1,77 @@
+first.txt
+pom.xml
+README.md
+result/
+src/
+target/
+.:
+total 2
+-rw-r--r-- 1 anasyrov 1049089  23 Mar  7 15:51 first.txt
+-rw-r--r-- 1 anasyrov 1049089 431 Mar  7 10:14 pom.xml
+-rw-r--r-- 1 anasyrov 1049089   0 Mar  7 10:14 README.md
+drwxr-xr-x 1 anasyrov 1049089   0 Mar  7 15:55 result/
+drwxr-xr-x 1 anasyrov 1049089   0 Mar  7 10:14 src/
+drwxr-xr-x 1 anasyrov 1049089   0 Mar  7 10:14 target/
+
+./result:
+total 5
+-rw-r--r-- 1 anasyrov 1049089   49 Mar  7 15:55 ls.log
+-rw-r--r-- 1 anasyrov 1049089 2311 Mar  7 15:53 reflog.log
+-rw-r--r-- 1 anasyrov 1049089    0 Mar  7 15:54 stash.log
+-rw-r--r-- 1 anasyrov 1049089    0 Mar  7 15:54 tag.log
+
+./src:
+total 0
+drwxr-xr-x 1 anasyrov 1049089 0 Mar  7 10:14 test/
+
+./src/test:
+total 0
+drwxr-xr-x 1 anasyrov 1049089 0 Mar  7 10:14 java/
+
+./src/test/java:
+total 4
+drwxr-xr-x 1 anasyrov 1049089 0 Mar  7 10:14 basic/
+drwxr-xr-x 1 anasyrov 1049089 0 Mar  7 10:14 controlStatements/
+drwxr-xr-x 1 anasyrov 1049089 0 Mar  7 15:51 main/
+drwxr-xr-x 1 anasyrov 1049089 0 Mar  7 10:14 objects/
+
+./src/test/java/basic:
+total 10
+-rw-r--r-- 1 anasyrov 1049089  391 Mar  7 10:14 Comment.java
+-rw-r--r-- 1 anasyrov 1049089 1016 Mar  7 10:14 DataTypes.java
+-rw-r--r-- 1 anasyrov 1049089 3244 Mar  7 10:14 Operators.java
+-rw-r--r-- 1 anasyrov 1049089  211 Mar  7 10:14 Variables.java
+
+./src/test/java/controlStatements:
+total 4
+-rw-r--r-- 1 anasyrov 1049089 3793 Mar  7 10:14 ControlStatements.java
+
+./src/test/java/main:
+total 4
+-rw-r--r-- 1 anasyrov 1049089 951 Mar  7 15:51 Main.java
+
+./src/test/java/objects:
+total 6
+-rw-r--r-- 1 anasyrov 1049089  184 Mar  7 10:14 Person.java
+-rw-r--r-- 1 anasyrov 1049089  599 Mar  7 10:14 Student.java
+-rw-r--r-- 1 anasyrov 1049089 1499 Mar  7 10:14 Teacher.java
+
+./target:
+total 4
+drwxr-xr-x 1 anasyrov 1049089 0 Mar  7 10:14 test-classes/
+
+./target/test-classes:
+total 5
+-rw-r--r-- 1 anasyrov 1049089 914 Mar  7 10:14 java-tutorial.iml
+-rw-r--r-- 1 anasyrov 1049089 431 Mar  7 10:14 pom.xml
+-rw-r--r-- 1 anasyrov 1049089   0 Mar  7 10:14 README.md
+drwxr-xr-x 1 anasyrov 1049089   0 Mar  7 10:14 target/
+
+./target/test-classes/target:
+total 4
+drwxr-xr-x 1 anasyrov 1049089 0 Mar  7 10:14 test-classes/
+
+./target/test-classes/target/test-classes:
+total 1
+-rw-r--r-- 1 anasyrov 1049089 431 Mar  7 10:14 pom.xml
+-rw-r--r-- 1 anasyrov 1049089   0 Mar  7 10:14 README.md

@@ -1,0 +1,49 @@
+25e61e9 HEAD@{0}: commit: .gitignore
+b6c18f8 HEAD@{1}: checkout: moving from jkubelova to anasyrov
+40e0aa2 HEAD@{2}: commit: .git ignore
+225fff3 HEAD@{3}: commit: Main file2
+b5d5fef HEAD@{4}: reset: moving to HEAD
+b5d5fef HEAD@{5}: checkout: moving from master to jkubelova
+b6c18f8 HEAD@{6}: reset: moving to HEAD
+b6c18f8 HEAD@{7}: checkout: moving from jkubelova to master
+b5d5fef HEAD@{8}: checkout: moving from b5d5fef762bac622a21bc56674f4769f6ff1a306 to jkubelova
+b5d5fef HEAD@{9}: checkout: moving from jkubelova to b5d5fef7
+b5d5fef HEAD@{10}: checkout: moving from 73a89067 to jkubelova
+b5d5fef HEAD@{11}: checkout: moving from jkubelova to 73a89067
+b5d5fef HEAD@{12}: checkout: moving from 38d64a6554022d740be73832a43dd28aecb47ab4 to jkubelova
+38d64a6 HEAD@{13}: commit (merge): Solved merge problem
+e217d60 HEAD@{14}: checkout: moving from jkubelova to e217d60
+b5d5fef HEAD@{15}: checkout: moving from e217d607bacfda8a3942e5ade4c4d47c74bc1ec9 to jkubelova
+e217d60 HEAD@{16}: commit: Commit waiting for conflict
+73a8906 HEAD@{17}: checkout: moving from jkubelova to 73a8906
+b5d5fef HEAD@{18}: commit: File changed for merge
+73a8906 HEAD@{19}: pull origin jkubelova: Fast-forward
+06fc018 HEAD@{20}: checkout: moving from anasyrov06 to jkubelova
+2844266 HEAD@{21}: commit: OK
+6f9d8a0 HEAD@{22}: reset: moving to 6f9d8a0
+b6c18f8 HEAD@{23}: checkout: moving from anasyrov to anasyrov06
+b6c18f8 HEAD@{24}: checkout: moving from anasyrov03 to anasyrov
+b6c18f8 HEAD@{25}: checkout: moving from anasyrov02 to anasyrov03
+b6c18f8 HEAD@{26}: checkout: moving from anasyrov to anasyrov02
+b6c18f8 HEAD@{27}: checkout: moving from master to anasyrov
+b6c18f8 HEAD@{28}: commit: Added 2 lines
+6f9d8a0 HEAD@{29}: commit (amend): message
+1c6429a HEAD@{30}: commit (amend): message
+c726615 HEAD@{31}: commit: message
+8a5b22b HEAD@{32}: clone: from https://git.profinit.eu/skoleni/git.git
+* anasyrov
+  anasyrov02
+  anasyrov03
+  anasyrov06
+  jkubelova
+  master
+  origin/cherry-pick-from-this-branch
+  remotes/origin/HEAD -> origin/master
+  remotes/origin/branch-for-fetch
+  remotes/origin/cherry-pick-from-this-branch
+  remotes/origin/feature/refactor-teacher-student-list
+  remotes/origin/jkubelova
+  remotes/origin/kubelova-for-merge
+  remotes/origin/kubelova-for-rebase
+  remotes/origin/master
+  remotes/origin/master-doc
