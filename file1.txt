@@ -1,0 +1,2 @@
+We're learning working with Git. 
+Commit will come soon. Really.
