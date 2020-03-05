@@ -47,3 +47,46 @@ c726615 HEAD@{31}: commit: message
   remotes/origin/kubelova-for-rebase
   remotes/origin/master
   remotes/origin/master-doc
+de9b627 HEAD@{0}: commit: .gitignore and keep
+8cc221c HEAD@{1}: checkout: moving from master to pkminek
+85276df HEAD@{2}: checkout: moving from pkminek to master
+8cc221c HEAD@{3}: checkout: moving from master to pkminek
+85276df HEAD@{4}: checkout: moving from pkminek to master
+8cc221c HEAD@{5}: checkout: moving from 62dd70b607de3e41fba71f285a6596778f649e78 to pkminek
+62dd70b HEAD@{6}: checkout: moving from ca3a451fc8bfc02496750d46d32d0f7522d37b03 to origin/pkminek
+ca3a451 HEAD@{7}: checkout: moving from pkminek to origin
+8cc221c HEAD@{8}: rebase finished: returning to refs/heads/pkminek
+8cc221c HEAD@{9}: rebase: Revert "pkminek verze 1"
+0636193 HEAD@{10}: rebase: pkminek verze 1
+56cdb07 HEAD@{11}: rebase: testfile10.txt
+fbd6c1c HEAD@{12}: rebase: checkout origin/jklingenbergova-rebase
+e1670e7 HEAD@{13}: commit: pro rebase
+62dd70b HEAD@{14}: reset: moving to HEAD~1
+d6abf6f HEAD@{15}: merge origin/jklingenbergova-merge: Merge made by the 'recursive' strategy.
+62dd70b HEAD@{16}: checkout: moving from fbd6c1cf9c1534023d6b1d568251d60df715fb2b to pkminek
+fbd6c1c HEAD@{17}: checkout: moving from pkminek to origin/jklingenbergova-merge
+62dd70b HEAD@{18}: checkout: moving from pkminek2 to pkminek
+26281f8 HEAD@{19}: checkout: moving from pkminek to pkminek2
+62dd70b HEAD@{20}: checkout: moving from master to pkminek
+85276df HEAD@{21}: checkout: moving from pkminek to master
+62dd70b HEAD@{22}: checkout: moving from pkminek2 to pkminek
+26281f8 HEAD@{23}: checkout: moving from master to pkminek2
+85276df HEAD@{24}: checkout: moving from pkminek2 to master
+26281f8 HEAD@{25}: checkout: moving from pkminek to pkminek2
+62dd70b HEAD@{26}: checkout: moving from 0782249c5cd795f3500951c218ec06cdfb63bbfa to pkminek
+0782249 HEAD@{27}: checkout: moving from pkminek to origin/jbabusik
+62dd70b HEAD@{28}: checkout: moving from master to pkminek
+85276df HEAD@{29}: checkout: moving from pkninek to master
+26281f8 HEAD@{30}: checkout: moving from pkminek to pkninek
+62dd70b HEAD@{31}: checkout: moving from pkminek to pkminek
+62dd70b HEAD@{32}: revert: Revert "pkminek verze 1"
+02f011b HEAD@{33}: checkout: moving from pkminek2 to pkminek
+26281f8 HEAD@{34}: checkout: moving from pkminek to pkminek2
+02f011b HEAD@{35}: checkout: moving from pkminek2 to pkminek
+26281f8 HEAD@{36}: checkout: moving from pkminek to pkminek2
+02f011b HEAD@{37}: commit: pkminek verze 1
+85276df HEAD@{38}: checkout: moving from master to pkminek
+85276df HEAD@{39}: checkout: moving from pkminek to master
+85276df HEAD@{40}: checkout: moving from master to pkminek
+85276df HEAD@{41}: commit: testfile10.txt
+26281f8 HEAD@{42}: clone: from https://git.profinit.eu/skoleni/git.git
