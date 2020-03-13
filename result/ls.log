@@ -75,3 +75,82 @@ drwxr-xr-x 1 anasyrov 1049089 0 Mar  7 10:14 test-classes/
 total 1
 -rw-r--r-- 1 anasyrov 1049089 431 Mar  7 10:14 pom.xml
 -rw-r--r-- 1 anasyrov 1049089   0 Mar  7 10:14 README.md
+.:
+total 19
+-rw-r--r-- 1 pkminek 1049089 10222 Mar  5 16:07 Dursec.sql
+-rw-r--r-- 1 pkminek 1049089    88 Mar  5 16:11 file1.txt
+-rw-r--r-- 1 pkminek 1049089     0 Mar  5 16:11 file10.txt
+-rw-r--r-- 1 pkminek 1049089     0 Mar  5 16:11 file2.txt
+-rw-r--r-- 1 pkminek 1049089    23 Mar  5 12:49 first.txt
+-rw-r--r-- 1 pkminek 1049089     0 Mar  5 15:52 log.log
+-rw-r--r-- 1 pkminek 1049089  3109 Feb 12 13:01 P_DQA_groups.sql
+-rw-r--r-- 1 pkminek 1049089   431 Mar  5 12:49 pom.xml
+-rw-r--r-- 1 pkminek 1049089     0 Mar  5 12:49 README.md
+drwxr-xr-x 1 pkminek 1049089     0 Mar  5 16:25 result/
+drwxr-xr-x 1 pkminek 1049089     0 Mar  5 12:49 src/
+drwxr-xr-x 1 pkminek 1049089     0 Mar  5 12:49 target/
+-rw-r--r-- 1 pkminek 1049089     0 Mar  5 15:37 testfile10.txt
+
+./result:
+total 17
+-rw-r--r-- 1 pkminek 1049089 2081 Mar  5 16:25 branch.log
+-rw-r--r-- 1 pkminek 1049089 2407 Mar  5 12:49 ls.log
+-rw-r--r-- 1 pkminek 1049089 5016 Mar  5 16:24 reflog.log
+-rw-r--r-- 1 pkminek 1049089    0 Mar  5 12:49 stash.log
+-rw-r--r-- 1 pkminek 1049089   66 Mar  5 16:25 tag.log
+
+./src:
+total 0
+drwxr-xr-x 1 pkminek 1049089 0 Mar  5 12:49 test/
+
+./src/test:
+total 0
+drwxr-xr-x 1 pkminek 1049089 0 Mar  5 12:49 java/
+
+./src/test/java:
+total 0
+drwxr-xr-x 1 pkminek 1049089 0 Mar  5 12:49 basic/
+drwxr-xr-x 1 pkminek 1049089 0 Mar  5 12:49 controlStatements/
+drwxr-xr-x 1 pkminek 1049089 0 Mar  5 12:49 main/
+drwxr-xr-x 1 pkminek 1049089 0 Mar  5 12:49 objects/
+
+./src/test/java/basic:
+total 10
+-rw-r--r-- 1 pkminek 1049089  391 Mar  5 12:49 Comment.java
+-rw-r--r-- 1 pkminek 1049089 1016 Mar  5 12:49 DataTypes.java
+-rw-r--r-- 1 pkminek 1049089 3244 Mar  5 12:49 Operators.java
+-rw-r--r-- 1 pkminek 1049089  211 Mar  5 12:49 Variables.java
+
+./src/test/java/controlStatements:
+total 4
+-rw-r--r-- 1 pkminek 1049089 3793 Mar  5 12:49 ControlStatements.java
+
+./src/test/java/main:
+total 4
+-rw-r--r-- 1 pkminek 1049089 951 Mar  5 12:49 Main.java
+
+./src/test/java/objects:
+total 6
+-rw-r--r-- 1 pkminek 1049089  184 Mar  5 12:49 Person.java
+-rw-r--r-- 1 pkminek 1049089  599 Mar  5 12:49 Student.java
+-rw-r--r-- 1 pkminek 1049089 1499 Mar  5 12:49 Teacher.java
+
+./target:
+total 0
+drwxr-xr-x 1 pkminek 1049089 0 Mar  5 12:49 test-classes/
+
+./target/test-classes:
+total 5
+-rw-r--r-- 1 pkminek 1049089 914 Mar  5 12:49 java-tutorial.iml
+-rw-r--r-- 1 pkminek 1049089 431 Mar  5 12:49 pom.xml
+-rw-r--r-- 1 pkminek 1049089   0 Mar  5 12:49 README.md
+drwxr-xr-x 1 pkminek 1049089   0 Mar  5 12:49 target/
+
+./target/test-classes/target:
+total 0
+drwxr-xr-x 1 pkminek 1049089 0 Mar  5 12:49 test-classes/
+
+./target/test-classes/target/test-classes:
+total 1
+-rw-r--r-- 1 pkminek 1049089 431 Mar  5 12:49 pom.xml
+-rw-r--r-- 1 pkminek 1049089   0 Mar  5 12:49 README.md
