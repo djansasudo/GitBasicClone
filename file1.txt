@@ -5,6 +5,8 @@ Resetting, Checking Out & Reverting | Atlassian Git tutorials
 Resetting, Checking Out & Reverting
 Because they’re so similar, it’s very easy to mix up which command should be used in any given development scenario. In this article, we’ll compare the most common configurations of git reset, git checkout, and git revert. Hopefully, you’ll walk away with the confidence to navigate your repository using any of these commands.
 
+fix 1 of feature 1
+
 The three trees of Git
 A checkout is an operation that moves the HEAD ref pointer to a specified commit. To demonstrate this consider the following example.
 
