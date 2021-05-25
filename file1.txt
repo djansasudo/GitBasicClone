@@ -1,7 +1,7 @@
 We're learning working with Git. 
 Commit will come soon. Really. xxxxxxxxxxxx
 First commit created.
-Resetting, Checking Out & Reverting | Atlassian Git tutorials
+Resetting, 111111 Checking Out & Reverting | Atlassian Git tutorials
 Resetting, Checking Out & Reverting
 Because they’re so similar, it’s very easy to mix up which command should be used in any given development scenario. In this article, we’ll compare the most common configurations of git reset, git checkout, and git revert. Hopefully, you’ll walk away with the confidence to navigate your repository using any of these commands.
 
