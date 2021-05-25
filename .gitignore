@@ -43,3 +43,5 @@ nbproject
 *.iml
 .project
 .settings
+
+.vs
