@@ -1,4 +1,5 @@
-public decimal Add1(decimal input) tpr
+public decimal Add1(decimal input) Michal dja tpr
+>>>>>>> 9dc7c4396534a0009b6ea8d8243824dcb99edf9e
 {
 	try
 	{
