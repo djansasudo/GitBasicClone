@@ -1,4 +1,4 @@
-public decimal Add1(decimal input) Michal
+public decimal Add1(decimal input) Michal dja
 {
 	try
 	{
